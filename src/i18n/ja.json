@@ -1,0 +1,73 @@
+{
+  "meta": {
+    "title": "somansch · Home Assistant 用の統合",
+    "description": "somansch による Home Assistant 用のカスタム統合。それぞれの機能、ウェブサイト、Marketplace (HACS) への入り口を紹介します。"
+  },
+  "nav": {
+    "label": "セクション",
+    "integrations": "統合",
+    "install": "インストール",
+    "theme": "ライトとダークを切り替える",
+    "language": "このページの言語"
+  },
+  "suggest": {
+    "text": "このページは日本語でもご覧いただけます。",
+    "go": "切り替える",
+    "close": "閉じる"
+  },
+  "hero": {
+    "eyebrow": "カスタム統合",
+    "title_before": "",
+    "title_em": "Home Assistant",
+    "title_after": " 用の統合。",
+    "lede": "6 つの統合があり、それぞれ専用のダッシュボードカードが付いています。すべてオープンソースで、Marketplace (HACS) からインストールします。",
+    "browse": "統合を見る",
+    "github": "GitHub プロフィール"
+  },
+  "list": {
+    "eyebrow": "統合",
+    "title": "一覧。",
+    "card": "ダッシュボードカード",
+    "listed": "Marketplace のデフォルトリスト",
+    "custom": "Marketplace: カスタムリポジトリ",
+    "website": "ウェブサイト",
+    "readme": "README",
+    "marketplace": "Marketplace で開く",
+    "github": "GitHub",
+    "retired_title": "メンテナンス終了",
+    "retired": "メンテナンスは終了しました。後継は {name} です。"
+  },
+  "integrations": {
+    "annuals": "誕生日、記念日、祝日など毎年の日付を Home Assistant に。何回目か、あと何日かも分かります。",
+    "blitzer": "エリア内やルート沿いで Blitzer.de が報告する内容を、Home Assistant の地図上のエンティティとして表示します。",
+    "lufop_radar": "指定した場所の近くにある固定式の速度取締カメラ、移動式のレーダー取締り、信号無視取締カメラを Lufop のデータベースから取得します。フランス、ベルギー、スイスでテスト済みです。",
+    "market_ticker_ultra": "リアルタイムの相場、ポートフォリオ、ニュース。アカウントも API キーも不要です。",
+    "netatmo_weather": "Netatmo ウェザーステーションを、ライブ値、自分専用の Netatmo アプリ、Netatmo が保存している履歴とともに。",
+    "scalable": "Scalable Capital のブローカーポートフォリオをセンサーとして、またダッシュボードに。非公式です。",
+    "tibberbridge": "Tibber Bridge の状態と Pulse の電池を、LAN から直接取得します。",
+    "tomtom": "TomTom の交通情報と、通勤ルートの所要時間。"
+  },
+  "install": {
+    "eyebrow": "インストール",
+    "title": "どれも同じ手順です。",
+    "steps": [
+      [
+        "Marketplace で開く",
+        "上の各項目には、お使いの Home Assistant の Marketplace (HACS) でその統合を開くボタンがあります。"
+      ],
+      [
+        "ダウンロードして再起動",
+        "そこでダウンロードし、Home Assistant を再起動します。まだデフォルトリストにない統合は、先にカスタムリポジトリとして追加されます。これはボタンが行います。"
+      ],
+      [
+        "統合を追加",
+        "{settings} → {devices_services} → {add_integration} に進み、名前で検索します。セットアップは README またはウェブサイトに説明があります。"
+      ]
+    ]
+  },
+  "foot": {
+    "unofficial": "非公式です。",
+    "disclaimer": "これらの統合はいずれも、利用しているサービスの提供企業とは関係がなく、承認もサポートも受けていません。各名称はそれぞれの所有者の商標です。",
+    "coffee": "Buy me a coffee"
+  }
+}

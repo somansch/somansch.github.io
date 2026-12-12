@@ -1,0 +1,64 @@
+{
+  "meta": {
+    "title": "somansch · Integrations for Home Assistant",
+    "description": "Custom integrations for Home Assistant by somansch: what each one does, its website, and the way into the Marketplace (HACS)."
+  },
+  "nav": {
+    "label": "Sections",
+    "integrations": "Integrations",
+    "install": "Installation",
+    "theme": "Switch between light and dark",
+    "language": "Language of this page"
+  },
+  "suggest": {
+    "text": "This page is also available in English.",
+    "go": "Switch",
+    "close": "Close"
+  },
+  "hero": {
+    "eyebrow": "Custom integrations",
+    "title_before": "Integrations for ",
+    "title_em": "Home Assistant",
+    "title_after": ".",
+    "lede": "Six integrations, each with a dashboard card of its own. All are open source and installed through the Marketplace (HACS).",
+    "browse": "See the integrations",
+    "github": "GitHub profile"
+  },
+  "list": {
+    "eyebrow": "Integrations",
+    "title": "What there is.",
+    "card": "Dashboard card",
+    "listed": "Marketplace default list",
+    "custom": "Marketplace: custom repository",
+    "website": "Website",
+    "readme": "README",
+    "marketplace": "Open in Marketplace",
+    "github": "GitHub",
+    "retired_title": "No longer maintained",
+    "retired": "No longer maintained. Its successor is {name}."
+  },
+  "integrations": {
+    "annuals": "Birthdays, anniversaries, holidays and other yearly dates in Home Assistant - with which occurrence it is and how many days are left.",
+    "blitzer": "What Blitzer.de reports in an area or along a route, as entities on Home Assistant's map.",
+    "lufop_radar": "Fixed speed cameras, mobile radar checks and red light cameras near a location, from the Lufop database. Tested with France, Belgium and Switzerland.",
+    "market_ticker_ultra": "Live quotes, portfolios and news - no account, no API key.",
+    "netatmo_weather": "The Netatmo weather station with live values, a Netatmo app of your own and the history Netatmo keeps.",
+    "scalable": "A Scalable Capital broker portfolio as sensors and on a dashboard. Unofficial.",
+    "tibberbridge": "The Tibber Bridge's health and your Pulse's battery, straight from your LAN.",
+    "tomtom": "TomTom's traffic reports and your commute's travel time."
+  },
+  "install": {
+    "eyebrow": "Installation",
+    "title": "The same way for all of them.",
+    "steps": [
+      ["Open it in the Marketplace", "Every entry above has a button that opens the integration in the Marketplace (HACS) of your Home Assistant."],
+      ["Download and restart", "Download it there and restart Home Assistant. An integration that is not in the default list yet is added as a custom repository first; the button does that for you."],
+      ["Add the integration", "Go to {settings} → {devices_services} → {add_integration} and search for its name. Its README or website describes the setup."]
+    ]
+  },
+  "foot": {
+    "unofficial": "Unofficial.",
+    "disclaimer": "None of these integrations is affiliated with, endorsed by or supported by the companies whose services they use. Their names are trademarks of their owners.",
+    "coffee": "Buy me a coffee"
+  }
+}

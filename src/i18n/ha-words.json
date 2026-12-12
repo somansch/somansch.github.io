@@ -1,0 +1,77 @@
+{
+  "en": {
+    "settings": "Settings",
+    "devices_services": "Devices & services",
+    "add_integration": "Add integration"
+  },
+  "de": {
+    "settings": "Einstellungen",
+    "devices_services": "Geräte & Dienste",
+    "add_integration": "Integration hinzufügen"
+  },
+  "fr": {
+    "settings": "Paramètres",
+    "devices_services": "Appareils et services",
+    "add_integration": "Ajouter une intégration"
+  },
+  "it": {
+    "settings": "Impostazioni",
+    "devices_services": "Dispositivi e servizi",
+    "add_integration": "Aggiungi integrazione"
+  },
+  "es": {
+    "settings": "Configuración",
+    "devices_services": "Dispositivos y servicios",
+    "add_integration": "Añadir integración"
+  },
+  "pt": {
+    "settings": "Configuração",
+    "devices_services": "Dispositivos & serviços",
+    "add_integration": "Adicionar integração"
+  },
+  "nl": {
+    "settings": "Instellingen",
+    "devices_services": "Apparaten en diensten",
+    "add_integration": "Integratie toevoegen"
+  },
+  "sv": {
+    "settings": "Inställningar",
+    "devices_services": "Enheter och tjänster",
+    "add_integration": "Lägg till integration"
+  },
+  "nb": {
+    "settings": "Innstillinger",
+    "devices_services": "Enheter og tjenester",
+    "add_integration": "Legg til integrasjon"
+  },
+  "pl": {
+    "settings": "Ustawienia",
+    "devices_services": "Urządzenia oraz usługi",
+    "add_integration": "Dodaj integrację"
+  },
+  "cs": {
+    "settings": "Nastavení",
+    "devices_services": "Zařízení a služby",
+    "add_integration": "Přidat integraci"
+  },
+  "ru": {
+    "settings": "Настройки",
+    "devices_services": "Устройства и службы",
+    "add_integration": "Добавить интеграцию"
+  },
+  "ja": {
+    "settings": "設定",
+    "devices_services": "デバイスとサービス",
+    "add_integration": "統合を追加"
+  },
+  "zh-Hans": {
+    "settings": "设置",
+    "devices_services": "设备与服务",
+    "add_integration": "添加集成"
+  },
+  "zh-Hant": {
+    "settings": "設定",
+    "devices_services": "裝置與服務",
+    "add_integration": "增加整合"
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "meta": {
+    "title": "somansch · Integracje dla Home Assistant",
+    "description": "Niestandardowe integracje dla Home Assistant autorstwa somansch: co robi każda z nich, jej strona i droga do Marketplace (HACS)."
+  },
+  "nav": {
+    "label": "Sekcje",
+    "integrations": "Integracje",
+    "install": "Instalacja",
+    "theme": "Przełącz między jasnym a ciemnym",
+    "language": "Język tej strony"
+  },
+  "suggest": {
+    "text": "Ta strona jest dostępna także po polsku.",
+    "go": "Przełącz",
+    "close": "Zamknij"
+  },
+  "hero": {
+    "eyebrow": "Niestandardowe integracje",
+    "title_before": "Integracje dla ",
+    "title_em": "Home Assistant",
+    "title_after": ".",
+    "lede": "Sześć integracji, każda z własną kartą dashboardu. Wszystkie mają otwarty kod i instaluje się je przez Marketplace (HACS).",
+    "browse": "Zobacz integracje",
+    "github": "Profil na GitHubie"
+  },
+  "list": {
+    "eyebrow": "Integracje",
+    "title": "Co jest dostępne.",
+    "card": "Karta dashboardu",
+    "listed": "Domyślna lista Marketplace",
+    "custom": "Marketplace: niestandardowe repozytorium",
+    "website": "Strona",
+    "readme": "README",
+    "marketplace": "Otwórz w Marketplace",
+    "github": "GitHub",
+    "retired_title": "Już nierozwijane",
+    "retired": "Nie jest już rozwijana. Jej następcą jest {name}."
+  },
+  "integrations": {
+    "annuals": "Urodziny, rocznice, święta i inne coroczne daty w Home Assistant - z informacją, który to raz i ile dni zostało.",
+    "blitzer": "To, co Blitzer.de zgłasza na obszarze lub wzdłuż trasy, jako encje na mapie Home Assistant.",
+    "lufop_radar": "Stałe fotoradary, mobilne kontrole radarowe i kamery na czerwonym świetle w pobliżu miejsca, z bazy Lufop. Przetestowano dla Francji, Belgii i Szwajcarii.",
+    "market_ticker_ultra": "Notowania na żywo, portfele i wiadomości - bez konta, bez klucza API.",
+    "netatmo_weather": "Stacja pogodowa Netatmo z wartościami na żywo, własną aplikacją Netatmo i historią, którą przechowuje Netatmo.",
+    "scalable": "Portfel maklerski w Scalable Capital jako sensory i na dashboardzie. Nieoficjalna.",
+    "tibberbridge": "Stan Tibber Bridge i bateria twojego Pulse, prosto z sieci lokalnej.",
+    "tomtom": "Komunikaty drogowe TomTom i czas przejazdu twojej codziennej trasy."
+  },
+  "install": {
+    "eyebrow": "Instalacja",
+    "title": "Ta sama droga dla wszystkich.",
+    "steps": [
+      [
+        "Otwórz w Marketplace",
+        "Każda pozycja powyżej ma przycisk, który otwiera integrację w Marketplace (HACS) twojego Home Assistant."
+      ],
+      [
+        "Pobierz i uruchom ponownie",
+        "Pobierz ją tam i uruchom ponownie Home Assistant. Integracja, której nie ma jeszcze na domyślnej liście, jest najpierw dodawana jako niestandardowe repozytorium; robi to przycisk."
+      ],
+      [
+        "Dodaj integrację",
+        "Przejdź do {settings} → {devices_services} → {add_integration} i wyszukaj jej nazwę. Konfigurację opisuje README lub strona integracji."
+      ]
+    ]
+  },
+  "foot": {
+    "unofficial": "Nieoficjalne.",
+    "disclaimer": "Żadna z tych integracji nie jest powiązana z firmami, z których usług korzysta, ani przez nie wspierana lub rekomendowana. Nazwy są znakami towarowymi ich właścicieli.",
+    "coffee": "Buy me a coffee"
+  }
+}

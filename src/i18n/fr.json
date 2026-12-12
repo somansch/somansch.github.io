@@ -1,0 +1,73 @@
+{
+  "meta": {
+    "title": "somansch · Intégrations pour Home Assistant",
+    "description": "Intégrations personnalisées pour Home Assistant par somansch : ce que fait chacune, son site web et le chemin vers le Marketplace (HACS)."
+  },
+  "nav": {
+    "label": "Sections",
+    "integrations": "Intégrations",
+    "install": "Installation",
+    "theme": "Basculer entre clair et sombre",
+    "language": "Langue de cette page"
+  },
+  "suggest": {
+    "text": "Cette page existe aussi en français.",
+    "go": "Changer",
+    "close": "Fermer"
+  },
+  "hero": {
+    "eyebrow": "Intégrations personnalisées",
+    "title_before": "Des intégrations pour ",
+    "title_em": "Home Assistant",
+    "title_after": ".",
+    "lede": "Six intégrations, chacune avec sa propre carte de tableau de bord. Toutes sont open source et s'installent via le Marketplace (HACS).",
+    "browse": "Voir les intégrations",
+    "github": "Profil GitHub"
+  },
+  "list": {
+    "eyebrow": "Intégrations",
+    "title": "Ce qui existe.",
+    "card": "Carte de tableau de bord",
+    "listed": "Liste par défaut du Marketplace",
+    "custom": "Marketplace : dépôt personnalisé",
+    "website": "Site web",
+    "readme": "README",
+    "marketplace": "Ouvrir dans le Marketplace",
+    "github": "GitHub",
+    "retired_title": "Plus maintenues",
+    "retired": "N'est plus maintenue. Son successeur est {name}."
+  },
+  "integrations": {
+    "annuals": "Anniversaires, fêtes, jours fériés et autres dates annuelles dans Home Assistant - avec le numéro de l'occurrence et le nombre de jours restants.",
+    "blitzer": "Ce que Blitzer.de signale dans une zone ou le long d'un itinéraire, sous forme d'entités sur la carte de Home Assistant.",
+    "lufop_radar": "Radars fixes, contrôles radar mobiles et radars de feu rouge près d'un lieu, issus de la base Lufop. Testé avec la France, la Belgique et la Suisse.",
+    "market_ticker_ultra": "Cours en direct, portefeuilles et actualités - sans compte, sans clé API.",
+    "netatmo_weather": "La station météo Netatmo avec des valeurs en direct, votre propre application Netatmo et l'historique que Netatmo conserve.",
+    "scalable": "Un portefeuille de courtage Scalable Capital sous forme de capteurs et sur un tableau de bord. Non officiel.",
+    "tibberbridge": "L'état du Tibber Bridge et la pile de votre Pulse, directement depuis votre réseau local.",
+    "tomtom": "Les informations trafic de TomTom et le temps de trajet de votre parcours quotidien."
+  },
+  "install": {
+    "eyebrow": "Installation",
+    "title": "Le même chemin pour toutes.",
+    "steps": [
+      [
+        "Ouvrir dans le Marketplace",
+        "Chaque entrée ci-dessus a un bouton qui ouvre l'intégration dans le Marketplace (HACS) de votre Home Assistant."
+      ],
+      [
+        "Télécharger et redémarrer",
+        "Téléchargez-la à cet endroit et redémarrez Home Assistant. Une intégration qui n'est pas encore dans la liste par défaut est d'abord ajoutée comme dépôt personnalisé ; le bouton s'en charge."
+      ],
+      [
+        "Ajouter l'intégration",
+        "Allez dans {settings} → {devices_services} → {add_integration} et cherchez son nom. Son README ou son site web décrit la configuration."
+      ]
+    ]
+  },
+  "foot": {
+    "unofficial": "Non officiel.",
+    "disclaimer": "Aucune de ces intégrations n'est affiliée aux entreprises dont elle utilise les services, ni approuvée ou prise en charge par elles. Leurs noms sont des marques de leurs propriétaires.",
+    "coffee": "Buy me a coffee"
+  }
+}

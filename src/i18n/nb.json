@@ -1,0 +1,73 @@
+{
+  "meta": {
+    "title": "somansch · Integrasjoner for Home Assistant",
+    "description": "Egendefinerte integrasjoner for Home Assistant av somansch: hva hver av dem gjør, nettstedet og veien til Marketplace (HACS)."
+  },
+  "nav": {
+    "label": "Seksjoner",
+    "integrations": "Integrasjoner",
+    "install": "Installasjon",
+    "theme": "Bytt mellom lyst og mørkt",
+    "language": "Språket på denne siden"
+  },
+  "suggest": {
+    "text": "Denne siden finnes også på norsk bokmål.",
+    "go": "Bytt",
+    "close": "Lukk"
+  },
+  "hero": {
+    "eyebrow": "Egendefinerte integrasjoner",
+    "title_before": "Integrasjoner for ",
+    "title_em": "Home Assistant",
+    "title_after": ".",
+    "lede": "Seks integrasjoner, hver med sitt eget dashbordkort. Alle har åpen kildekode og installeres via Marketplace (HACS).",
+    "browse": "Se integrasjonene",
+    "github": "GitHub-profil"
+  },
+  "list": {
+    "eyebrow": "Integrasjoner",
+    "title": "Det som finnes.",
+    "card": "Dashbordkort",
+    "listed": "Standardlisten i Marketplace",
+    "custom": "Marketplace: egendefinert repo",
+    "website": "Nettsted",
+    "readme": "README",
+    "marketplace": "Åpne i Marketplace",
+    "github": "GitHub",
+    "retired_title": "Vedlikeholdes ikke lenger",
+    "retired": "Vedlikeholdes ikke lenger. Etterfølgeren er {name}."
+  },
+  "integrations": {
+    "annuals": "Bursdager, jubileer, helligdager og andre årlige datoer i Home Assistant - med hvilken gang i rekken det er og hvor mange dager som gjenstår.",
+    "blitzer": "Det Blitzer.de melder i et område eller langs en rute, som entiteter på kartet i Home Assistant.",
+    "lufop_radar": "Faste fotobokser, mobile radarkontroller og rødlyskameraer nær et sted, fra Lufop-databasen. Testet med Frankrike, Belgia og Sveits.",
+    "market_ticker_ultra": "Kurser i sanntid, porteføljer og nyheter - ingen konto, ingen API-nøkkel.",
+    "netatmo_weather": "Netatmo-værstasjonen med liveverdier, din egen Netatmo-app og historikken Netatmo tar vare på.",
+    "scalable": "En meglerportefølje hos Scalable Capital som sensorer og på et dashbord. Uoffisiell.",
+    "tibberbridge": "Tilstanden til Tibber Bridge og batteriet i din Pulse, rett fra hjemmenettverket ditt.",
+    "tomtom": "Trafikkmeldingene fra TomTom og reisetiden på pendlerruten din."
+  },
+  "install": {
+    "eyebrow": "Installasjon",
+    "title": "Samme vei for alle.",
+    "steps": [
+      [
+        "Åpne i Marketplace",
+        "Hver oppføring ovenfor har en knapp som åpner integrasjonen i Marketplace (HACS) i din Home Assistant."
+      ],
+      [
+        "Last ned og start på nytt",
+        "Last den ned der og start Home Assistant på nytt. En integrasjon som ennå ikke står i standardlisten, legges først til som et egendefinert repo; det ordner knappen."
+      ],
+      [
+        "Legg til integrasjonen",
+        "Gå til {settings} → {devices_services} → {add_integration} og søk etter navnet. README-filen eller nettstedet beskriver oppsettet."
+      ]
+    ]
+  },
+  "foot": {
+    "unofficial": "Uoffisiell.",
+    "disclaimer": "Ingen av disse integrasjonene er tilknyttet selskapene de bruker tjenestene til, og ingen er godkjent eller støttet av dem. Navnene er varemerker som tilhører sine eiere.",
+    "coffee": "Buy me a coffee"
+  }
+}

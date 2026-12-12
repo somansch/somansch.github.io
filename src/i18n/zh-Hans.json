@@ -1,0 +1,73 @@
+{
+  "meta": {
+    "title": "somansch · Home Assistant 集成",
+    "description": "somansch 为 Home Assistant 制作的自定义集成：每个集成的功能、网站，以及进入 Marketplace (HACS) 的入口。"
+  },
+  "nav": {
+    "label": "章节",
+    "integrations": "集成",
+    "install": "安装",
+    "theme": "切换浅色和深色",
+    "language": "本页语言"
+  },
+  "suggest": {
+    "text": "本页也有简体中文版。",
+    "go": "切换",
+    "close": "关闭"
+  },
+  "hero": {
+    "eyebrow": "自定义集成",
+    "title_before": "适用于 ",
+    "title_em": "Home Assistant",
+    "title_after": " 的集成。",
+    "lede": "六个集成，每个都带有自己的仪表盘卡片。全部开源，通过 Marketplace (HACS) 安装。",
+    "browse": "查看集成",
+    "github": "GitHub 主页"
+  },
+  "list": {
+    "eyebrow": "集成",
+    "title": "现有的集成。",
+    "card": "仪表盘卡片",
+    "listed": "Marketplace 默认列表",
+    "custom": "Marketplace：自定义存储库",
+    "website": "网站",
+    "readme": "README",
+    "marketplace": "在 Marketplace 中打开",
+    "github": "GitHub",
+    "retired_title": "不再维护",
+    "retired": "已不再维护。后继者是 {name}。"
+  },
+  "integrations": {
+    "annuals": "把生日、纪念日、节假日和其他每年一次的日期放进 Home Assistant，并显示这是第几次、还剩多少天。",
+    "blitzer": "Blitzer.de 在某个区域内或某条路线沿途报告的内容，以实体形式显示在 Home Assistant 的地图上。",
+    "lufop_radar": "某个地点附近的固定测速摄像头、流动测速点和闯红灯摄像头，数据来自 Lufop 数据库。已在法国、比利时和瑞士测试。",
+    "market_ticker_ultra": "实时行情、投资组合和新闻，无需账户，无需 API 密钥。",
+    "netatmo_weather": "Netatmo 气象站：实时数值、你自己的 Netatmo 应用，以及 Netatmo 保存的历史记录。",
+    "scalable": "把 Scalable Capital 的券商投资组合变成传感器并显示在仪表盘上。非官方。",
+    "tibberbridge": "Tibber Bridge 的状态和 Pulse 的电池，直接来自你的局域网。",
+    "tomtom": "TomTom 的交通报告和你通勤路线的行程时间。"
+  },
+  "install": {
+    "eyebrow": "安装",
+    "title": "全部都是同样的步骤。",
+    "steps": [
+      [
+        "在 Marketplace 中打开",
+        "上面每一项都有一个按钮，可在你的 Home Assistant 的 Marketplace (HACS) 中打开该集成。"
+      ],
+      [
+        "下载并重启",
+        "在那里下载，然后重启 Home Assistant。尚未进入默认列表的集成会先作为自定义存储库添加，这一步由按钮完成。"
+      ],
+      [
+        "添加集成",
+        "前往 {settings} → {devices_services} → {add_integration}，搜索它的名称。设置方法见它的 README 或网站。"
+      ]
+    ]
+  },
+  "foot": {
+    "unofficial": "非官方。",
+    "disclaimer": "这些集成均与其所使用服务的公司无关，也未获得这些公司的认可或支持。各名称是其所有者的商标。",
+    "coffee": "Buy me a coffee"
+  }
+}

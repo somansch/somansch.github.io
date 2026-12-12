@@ -1,0 +1,95 @@
+---
+// The page: what this is, the integrations, the way to install one.
+import Base from "../layouts/Base.astro";
+import { INTEGRATIONS, repoUrl, marketplaceUrl } from "../integrations.js";
+import { LOCALES, withHaWords } from "../i18n/index.js";
+import versions from "../versions.json";
+
+const { lang } = Astro.props;
+const t = LOCALES[lang].strings;
+const current = INTEGRATIONS.filter((item) => !item.successor);
+const retired = INTEGRATIONS.filter((item) => item.successor);
+const name = (repo) => INTEGRATIONS.find((item) => item.repo === repo).name;
+const base = import.meta.env.BASE_URL.endsWith("/") ? import.meta.env.BASE_URL : `${import.meta.env.BASE_URL}/`;
+---
+
+<Base lang={lang} title={t.meta.title} description={t.meta.description}>
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">{t.hero.eyebrow}</p>
+        <h1>{t.hero.title_before}<em>{t.hero.title_em}</em>{t.hero.title_after}</h1>
+        <p class="lede">{t.hero.lede}</p>
+        <div class="actions">
+          <a class="button primary" href="#integrations">{t.hero.browse}</a>
+          <a class="button" href="https://github.com/somansch">{t.hero.github}</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="integrations" class="install">
+      <div class="section-head">
+        <p class="eyebrow">{t.list.eyebrow}</p>
+        <h2>{t.list.title}</h2>
+      </div>
+      <ul class="catalog">
+        {current.map((item) => (
+          <li id={item.repo}>
+            <img src={`${base}icons/${item.repo}.png`} alt="" width="48" height="48" loading="lazy" />
+            <div class="catalog-text">
+              <h3>
+                {item.name}
+                {versions[item.repo] && <span class="version">{versions[item.repo]}</span>}
+              </h3>
+              <p>{t.integrations[item.repo]}</p>
+              <p class="catalog-tags">
+                {item.card && <span>{t.list.card}</span>}
+                <span>{item.listed ? t.list.listed : t.list.custom}</span>
+              </p>
+              <p class="catalog-links">
+                <a class="main" href={item.site || `${repoUrl(item.repo)}#readme`}>{item.site ? t.list.website : t.list.readme}</a>
+                <a href={marketplaceUrl(item.repo)}>{t.list.marketplace}</a>
+                <a href={repoUrl(item.repo)}>{t.list.github}</a>
+              </p>
+            </div>
+          </li>
+        ))}
+      </ul>
+
+      <h3 class="catalog-head">{t.list.retired_title}</h3>
+      <ul class="catalog retired">
+        {retired.map((item) => {
+          const [before, after] = t.list.retired.split("{name}");
+          return (
+            <li>
+              <img src={`${base}icons/${item.repo}.png`} alt="" width="48" height="48" loading="lazy" />
+              <div class="catalog-text">
+                <h3>{item.name}</h3>
+                <p>{t.integrations[item.repo]}</p>
+                <p class="catalog-note">{before}<a href={`#${item.successor}`}>{name(item.successor)}</a>{after}</p>
+                <p class="catalog-links">
+                  <a href={repoUrl(item.repo)}>{t.list.github}</a>
+                </p>
+              </div>
+            </li>
+          );
+        })}
+      </ul>
+    </section>
+
+    <section id="install" class="install">
+      <div class="section-head">
+        <p class="eyebrow">{t.install.eyebrow}</p>
+        <h2>{t.install.title}</h2>
+      </div>
+      <ol class="steps three">
+        {t.install.steps.map(([title, text]) => (
+          <li>
+            <h3>{title}</h3>
+            <p>{withHaWords(lang, text)}</p>
+          </li>
+        ))}
+      </ol>
+    </section>
+  </main>
+</Base>

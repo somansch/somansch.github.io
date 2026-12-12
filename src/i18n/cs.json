@@ -1,0 +1,73 @@
+{
+  "meta": {
+    "title": "somansch · Integrace pro Home Assistant",
+    "description": "Vlastní integrace pro Home Assistant od somansch: co která umí, její web a cesta do Marketplace (HACS)."
+  },
+  "nav": {
+    "label": "Oddíly",
+    "integrations": "Integrace",
+    "install": "Instalace",
+    "theme": "Přepnout mezi světlým a tmavým vzhledem",
+    "language": "Jazyk této stránky"
+  },
+  "suggest": {
+    "text": "Tato stránka je k dispozici také v češtině.",
+    "go": "Přepnout",
+    "close": "Zavřít"
+  },
+  "hero": {
+    "eyebrow": "Vlastní integrace",
+    "title_before": "Integrace pro ",
+    "title_em": "Home Assistant",
+    "title_after": ".",
+    "lede": "Šest integrací, každá s vlastní kartou pro dashboard. Všechny mají otevřený kód a instalují se přes Marketplace (HACS).",
+    "browse": "Zobrazit integrace",
+    "github": "Profil na GitHubu"
+  },
+  "list": {
+    "eyebrow": "Integrace",
+    "title": "Co je k dispozici.",
+    "card": "Karta pro dashboard",
+    "listed": "Výchozí seznam Marketplace",
+    "custom": "Marketplace: vlastní repozitář",
+    "website": "Web",
+    "readme": "README",
+    "marketplace": "Otevřít v Marketplace",
+    "github": "GitHub",
+    "retired_title": "Již neudržované",
+    "retired": "Již se neudržuje. Jejím nástupcem je {name}."
+  },
+  "integrations": {
+    "annuals": "Narozeniny, výročí, svátky a další každoroční data v Home Assistant - s tím, pokolikáté to je a kolik dní zbývá.",
+    "blitzer": "Co Blitzer.de hlásí v oblasti nebo podél trasy, jako entity na mapě Home Assistant.",
+    "lufop_radar": "Pevné radary, mobilní radarové kontroly a kamery na červenou poblíž místa, z databáze Lufop. Testováno s Francií, Belgií a Švýcarskem.",
+    "market_ticker_ultra": "Živé kurzy, portfolia a zprávy - bez účtu, bez klíče API.",
+    "netatmo_weather": "Meteostanice Netatmo s živými hodnotami, vlastní aplikací Netatmo a historií, kterou Netatmo uchovává.",
+    "scalable": "Brokerské portfolio u Scalable Capital jako senzory a na dashboardu. Neoficiální.",
+    "tibberbridge": "Stav zařízení Tibber Bridge a baterie vašeho Pulse, přímo z vaší místní sítě.",
+    "tomtom": "Dopravní hlášení TomTom a doba jízdy na vaší pravidelné trase."
+  },
+  "install": {
+    "eyebrow": "Instalace",
+    "title": "Pro všechny stejná cesta.",
+    "steps": [
+      [
+        "Otevřete ji v Marketplace",
+        "Každá položka výše má tlačítko, které integraci otevře v Marketplace (HACS) vašeho Home Assistant."
+      ],
+      [
+        "Stáhněte a restartujte",
+        "Stáhněte ji tam a restartujte Home Assistant. Integrace, která ještě není ve výchozím seznamu, se nejprve přidá jako vlastní repozitář; postará se o to tlačítko."
+      ],
+      [
+        "Přidejte integraci",
+        "Přejděte na {settings} → {devices_services} → {add_integration} a vyhledejte její název. Nastavení popisuje její README nebo web."
+      ]
+    ]
+  },
+  "foot": {
+    "unofficial": "Neoficiální.",
+    "disclaimer": "Žádná z těchto integrací není spojena se společnostmi, jejichž služby využívá, ani jimi není schválena či podporována. Názvy jsou ochrannými známkami jejich vlastníků.",
+    "coffee": "Buy me a coffee"
+  }
+}

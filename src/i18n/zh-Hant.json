@@ -1,0 +1,73 @@
+{
+  "meta": {
+    "title": "somansch · Home Assistant 整合",
+    "description": "somansch 為 Home Assistant 製作的自訂整合：每個整合的功能、網站，以及進入 Marketplace (HACS) 的入口。"
+  },
+  "nav": {
+    "label": "章節",
+    "integrations": "整合",
+    "install": "安裝",
+    "theme": "切換淺色與深色",
+    "language": "本頁語言"
+  },
+  "suggest": {
+    "text": "本頁也有繁體中文版。",
+    "go": "切換",
+    "close": "關閉"
+  },
+  "hero": {
+    "eyebrow": "自訂整合",
+    "title_before": "適用於 ",
+    "title_em": "Home Assistant",
+    "title_after": " 的整合。",
+    "lede": "六個整合，每個都附有自己的儀表板面板。全部開源，透過 Marketplace (HACS) 安裝。",
+    "browse": "查看整合",
+    "github": "GitHub 個人頁面"
+  },
+  "list": {
+    "eyebrow": "整合",
+    "title": "現有的整合。",
+    "card": "儀表板面板",
+    "listed": "Marketplace 預設清單",
+    "custom": "Marketplace：自訂儲存庫",
+    "website": "網站",
+    "readme": "README",
+    "marketplace": "在 Marketplace 中開啟",
+    "github": "GitHub",
+    "retired_title": "不再維護",
+    "retired": "已不再維護。後繼者是 {name}。"
+  },
+  "integrations": {
+    "annuals": "把生日、紀念日、節日和其他每年一次的日期放進 Home Assistant，並顯示這是第幾次、還剩多少天。",
+    "blitzer": "Blitzer.de 在某個區域內或某條路線沿途回報的內容，以實體形式顯示在 Home Assistant 的地圖上。",
+    "lufop_radar": "某個地點附近的固定式測速照相、移動式測速點和闖紅燈照相，資料來自 Lufop 資料庫。已在法國、比利時和瑞士測試。",
+    "market_ticker_ultra": "即時行情、投資組合和新聞，不需帳號，不需 API 金鑰。",
+    "netatmo_weather": "Netatmo 氣象站：即時數值、你自己的 Netatmo 應用程式，以及 Netatmo 保存的歷史紀錄。",
+    "scalable": "把 Scalable Capital 的券商投資組合變成感測器並顯示在儀表板上。非官方。",
+    "tibberbridge": "Tibber Bridge 的狀態和 Pulse 的電池，直接來自你的區域網路。",
+    "tomtom": "TomTom 的交通回報和你通勤路線的行車時間。"
+  },
+  "install": {
+    "eyebrow": "安裝",
+    "title": "全部都是同樣的步驟。",
+    "steps": [
+      [
+        "在 Marketplace 中開啟",
+        "上面每一項都有一個按鈕，可在你的 Home Assistant 的 Marketplace (HACS) 中開啟該整合。"
+      ],
+      [
+        "下載並重新啟動",
+        "在那裡下載，然後重新啟動 Home Assistant。尚未進入預設清單的整合會先以自訂儲存庫的方式加入，這一步由按鈕完成。"
+      ],
+      [
+        "新增整合",
+        "前往 {settings} → {devices_services} → {add_integration}，搜尋它的名稱。設定方式請見它的 README 或網站。"
+      ]
+    ]
+  },
+  "foot": {
+    "unofficial": "非官方。",
+    "disclaimer": "這些整合均與其所使用服務的公司無關，也未獲得這些公司的認可或支援。各名稱是其擁有者的商標。",
+    "coffee": "Buy me a coffee"
+  }
+}

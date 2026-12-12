@@ -1,0 +1,73 @@
+{
+  "meta": {
+    "title": "somansch · Integrationer för Home Assistant",
+    "description": "Anpassade integrationer för Home Assistant av somansch: vad var och en gör, dess webbplats och vägen till Marketplace (HACS)."
+  },
+  "nav": {
+    "label": "Avsnitt",
+    "integrations": "Integrationer",
+    "install": "Installation",
+    "theme": "Växla mellan ljust och mörkt",
+    "language": "Språk på den här sidan"
+  },
+  "suggest": {
+    "text": "Den här sidan finns också på svenska.",
+    "go": "Byt",
+    "close": "Stäng"
+  },
+  "hero": {
+    "eyebrow": "Anpassade integrationer",
+    "title_before": "Integrationer för ",
+    "title_em": "Home Assistant",
+    "title_after": ".",
+    "lede": "Sex integrationer, var och en med ett eget dashboardkort. Alla har öppen källkod och installeras via Marketplace (HACS).",
+    "browse": "Se integrationerna",
+    "github": "GitHub-profil"
+  },
+  "list": {
+    "eyebrow": "Integrationer",
+    "title": "Det som finns.",
+    "card": "Dashboardkort",
+    "listed": "Marketplace standardlista",
+    "custom": "Marketplace: anpassat arkiv",
+    "website": "Webbplats",
+    "readme": "README",
+    "marketplace": "Öppna i Marketplace",
+    "github": "GitHub",
+    "retired_title": "Underhålls inte längre",
+    "retired": "Underhålls inte längre. Efterföljaren är {name}."
+  },
+  "integrations": {
+    "annuals": "Födelsedagar, årsdagar, helgdagar och andra årliga datum i Home Assistant - med vilken gång i ordningen det är och hur många dagar som återstår.",
+    "blitzer": "Det Blitzer.de rapporterar i ett område eller längs en rutt, som entiteter på Home Assistants karta.",
+    "lufop_radar": "Fasta fartkameror, mobila radarkontroller och rödljuskameror nära en plats, från Lufops databas. Testad med Frankrike, Belgien och Schweiz.",
+    "market_ticker_ultra": "Kurser i realtid, portföljer och nyheter - inget konto, ingen API-nyckel.",
+    "netatmo_weather": "Netatmos väderstation med livevärden, en egen Netatmo-app och den historik Netatmo sparar.",
+    "scalable": "En mäklarportfölj hos Scalable Capital som sensorer och på en dashboard. Inofficiell.",
+    "tibberbridge": "Tibber Bridges tillstånd och batteriet i din Pulse, direkt från ditt hemnätverk.",
+    "tomtom": "TomToms trafikmeddelanden och restiden för din pendling."
+  },
+  "install": {
+    "eyebrow": "Installation",
+    "title": "Samma väg för alla.",
+    "steps": [
+      [
+        "Öppna i Marketplace",
+        "Varje post ovan har en knapp som öppnar integrationen i Marketplace (HACS) i din Home Assistant."
+      ],
+      [
+        "Ladda ner och starta om",
+        "Ladda ner den där och starta om Home Assistant. En integration som ännu inte finns i standardlistan läggs först till som ett anpassat arkiv; det sköter knappen."
+      ],
+      [
+        "Lägg till integrationen",
+        "Gå till {settings} → {devices_services} → {add_integration} och sök efter dess namn. README-filen eller webbplatsen beskriver installationen."
+      ]
+    ]
+  },
+  "foot": {
+    "unofficial": "Inofficiell.",
+    "disclaimer": "Ingen av dessa integrationer är knuten till de företag vars tjänster den använder, och ingen stöds eller rekommenderas av dem. Namnen är varumärken som tillhör sina ägare.",
+    "coffee": "Buy me a coffee"
+  }
+}

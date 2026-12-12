@@ -1,0 +1,73 @@
+{
+  "meta": {
+    "title": "somansch · Integraties voor Home Assistant",
+    "description": "Aangepaste integraties voor Home Assistant van somansch: wat elke integratie doet, de website ervan en de weg naar de Marketplace (HACS)."
+  },
+  "nav": {
+    "label": "Onderdelen",
+    "integrations": "Integraties",
+    "install": "Installatie",
+    "theme": "Wisselen tussen licht en donker",
+    "language": "Taal van deze pagina"
+  },
+  "suggest": {
+    "text": "Deze pagina is er ook in het Nederlands.",
+    "go": "Wisselen",
+    "close": "Sluiten"
+  },
+  "hero": {
+    "eyebrow": "Aangepaste integraties",
+    "title_before": "Integraties voor ",
+    "title_em": "Home Assistant",
+    "title_after": ".",
+    "lede": "Zes integraties, elk met een eigen dashboardkaart. Ze zijn allemaal open source en worden via de Marketplace (HACS) geïnstalleerd.",
+    "browse": "Bekijk de integraties",
+    "github": "GitHub-profiel"
+  },
+  "list": {
+    "eyebrow": "Integraties",
+    "title": "Wat er is.",
+    "card": "Dashboardkaart",
+    "listed": "Standaardlijst van de Marketplace",
+    "custom": "Marketplace: aangepaste repository",
+    "website": "Website",
+    "readme": "README",
+    "marketplace": "Openen in de Marketplace",
+    "github": "GitHub",
+    "retired_title": "Niet meer onderhouden",
+    "retired": "Wordt niet meer onderhouden. De opvolger is {name}."
+  },
+  "integrations": {
+    "annuals": "Verjaardagen, jubilea, feestdagen en andere jaarlijkse data in Home Assistant - met de hoeveelste keer het is en hoeveel dagen het nog duurt.",
+    "blitzer": "Wat Blitzer.de meldt in een gebied of langs een route, als entiteiten op de kaart van Home Assistant.",
+    "lufop_radar": "Vaste flitspalen, mobiele radarcontroles en roodlichtcamera's bij een locatie, uit de Lufop-database. Getest met Frankrijk, België en Zwitserland.",
+    "market_ticker_ultra": "Live koersen, portefeuilles en nieuws - geen account, geen API-sleutel.",
+    "netatmo_weather": "Het Netatmo-weerstation met live waarden, een eigen Netatmo-app en de geschiedenis die Netatmo bewaart.",
+    "scalable": "Een brokerportefeuille bij Scalable Capital als sensoren en op een dashboard. Onofficieel.",
+    "tibberbridge": "De toestand van de Tibber Bridge en de batterij van je Pulse, rechtstreeks uit je thuisnetwerk.",
+    "tomtom": "De verkeersmeldingen van TomTom en de reistijd van je dagelijkse route."
+  },
+  "install": {
+    "eyebrow": "Installatie",
+    "title": "Voor allemaal dezelfde weg.",
+    "steps": [
+      [
+        "Open in de Marketplace",
+        "Elke vermelding hierboven heeft een knop die de integratie opent in de Marketplace (HACS) van je Home Assistant."
+      ],
+      [
+        "Download en herstart",
+        "Download de integratie daar en herstart Home Assistant. Een integratie die nog niet in de standaardlijst staat, wordt eerst als aangepaste repository toegevoegd; dat doet de knop voor je."
+      ],
+      [
+        "Voeg de integratie toe",
+        "Ga naar {settings} → {devices_services} → {add_integration} en zoek op de naam. De README of de website beschrijft de installatie."
+      ]
+    ]
+  },
+  "foot": {
+    "unofficial": "Onofficieel.",
+    "disclaimer": "Geen van deze integraties is verbonden met de bedrijven waarvan ze de diensten gebruikt, en geen wordt door die bedrijven goedgekeurd of ondersteund. De namen zijn handelsmerken van hun eigenaren.",
+    "coffee": "Buy me a coffee"
+  }
+}
