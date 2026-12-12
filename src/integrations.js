@@ -11,7 +11,7 @@ export const INTEGRATIONS = [
   { repo: "market_ticker_ultra", name: "Market Ticker Ultra", card: true, listed: true },
   { repo: "netatmo_weather", name: "Netatmo Weather Station", card: true, listed: false, site: "https://somansch.github.io/netatmo_weather/" },
   { repo: "scalable", name: "Scalable Capital", card: true, listed: true },
-  { repo: "tibberbridge", name: "Tibber Bridge", card: true, listed: true },
+  { repo: "tibberbridge", name: "Tibber Bridge", card: true, listed: true, site: "https://somansch.github.io/tibberbridge/" },
   { repo: "tomtom", name: "TomTom", card: true, listed: true },
   { repo: "blitzer", name: "Blitzer.de", card: true, listed: true, successor: "tomtom" },
   { repo: "lufop_radar", name: "Lufop Radar", card: false, listed: true, successor: "tomtom" },
