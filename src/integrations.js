@@ -7,7 +7,7 @@ export const OWNER = "somansch";
 export const COFFEE = "https://buymeacoffee.com/ou4lgpvlju";
 
 export const INTEGRATIONS = [
-  { repo: "annuals", name: "Annuals", card: true, listed: true },
+  { repo: "annuals", name: "Annuals", card: true, listed: true, site: "https://somansch.github.io/annuals/" },
   { repo: "market_ticker_ultra", name: "Market Ticker Ultra", card: true, listed: true, site: "https://somansch.github.io/market_ticker_ultra/" },
   { repo: "netatmo_weather", name: "Netatmo Weather Station", card: true, listed: false, site: "https://somansch.github.io/netatmo_weather/" },
   { repo: "scalable", name: "Scalable Capital", card: true, listed: true, site: "https://somansch.github.io/scalable/" },
