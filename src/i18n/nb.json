@@ -56,8 +56,8 @@
         "Hver oppføring ovenfor har en knapp som åpner integrasjonen i Marketplace (HACS) i din Home Assistant."
       ],
       [
-        "Last ned og start på nytt",
-        "Last den ned der og start Home Assistant på nytt. En integrasjon som ennå ikke står i standardlisten, legges først til som et egendefinert repo; det ordner knappen."
+        "Last ned",
+        "Last den ned der. En integrasjon som ennå ikke står i standardlisten, legges først til som et egendefinert repo; det ordner knappen."
       ],
       [
         "Legg til integrasjonen",

@@ -56,8 +56,8 @@
         "Cada entrada de arriba tiene un botón que abre la integración en el Marketplace (HACS) de tu Home Assistant."
       ],
       [
-        "Descarga y reinicia",
-        "Descárgala allí y reinicia Home Assistant. Una integración que aún no está en la lista predeterminada se añade antes como repositorio personalizado; el botón se encarga de ello."
+        "Descarga",
+        "Descárgala allí. Una integración que aún no está en la lista predeterminada se añade antes como repositorio personalizado; el botón se encarga de ello."
       ],
       [
         "Añade la integración",

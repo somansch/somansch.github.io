@@ -56,8 +56,8 @@
         "Elke vermelding hierboven heeft een knop die de integratie opent in de Marketplace (HACS) van je Home Assistant."
       ],
       [
-        "Download en herstart",
-        "Download de integratie daar en herstart Home Assistant. Een integratie die nog niet in de standaardlijst staat, wordt eerst als aangepaste repository toegevoegd; dat doet de knop voor je."
+        "Download",
+        "Download de integratie daar. Een integratie die nog niet in de standaardlijst staat, wordt eerst als aangepaste repository toegevoegd; dat doet de knop voor je."
       ],
       [
         "Voeg de integratie toe",

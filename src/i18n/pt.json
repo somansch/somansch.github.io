@@ -56,8 +56,8 @@
         "Cada entrada acima tem um botão que abre a integração no Marketplace (HACS) do seu Home Assistant."
       ],
       [
-        "Transferir e reiniciar",
-        "Transfira-a aí e reinicie o Home Assistant. Uma integração que ainda não está na lista predefinida é primeiro adicionada como repositório personalizado; o botão trata disso."
+        "Transferir",
+        "Transfira-a aí. Uma integração que ainda não está na lista predefinida é primeiro adicionada como repositório personalizado; o botão trata disso."
       ],
       [
         "Adicionar a integração",

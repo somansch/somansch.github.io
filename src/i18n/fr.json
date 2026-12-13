@@ -56,8 +56,8 @@
         "Chaque entrée ci-dessus a un bouton qui ouvre l'intégration dans le Marketplace (HACS) de votre Home Assistant."
       ],
       [
-        "Télécharger et redémarrer",
-        "Téléchargez-la à cet endroit et redémarrez Home Assistant. Une intégration qui n'est pas encore dans la liste par défaut est d'abord ajoutée comme dépôt personnalisé ; le bouton s'en charge."
+        "Télécharger",
+        "Téléchargez-la à cet endroit. Une intégration qui n'est pas encore dans la liste par défaut est d'abord ajoutée comme dépôt personnalisé ; le bouton s'en charge."
       ],
       [
         "Ajouter l'intégration",

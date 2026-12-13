@@ -56,8 +56,8 @@
         "Každá položka výše má tlačítko, které integraci otevře v Marketplace (HACS) vašeho Home Assistant."
       ],
       [
-        "Stáhněte a restartujte",
-        "Stáhněte ji tam a restartujte Home Assistant. Integrace, která ještě není ve výchozím seznamu, se nejprve přidá jako vlastní repozitář; postará se o to tlačítko."
+        "Stáhněte",
+        "Stáhněte ji tam. Integrace, která ještě není ve výchozím seznamu, se nejprve přidá jako vlastní repozitář; postará se o to tlačítko."
       ],
       [
         "Přidejte integraci",

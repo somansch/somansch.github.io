@@ -52,7 +52,7 @@
     "title": "Für alle derselbe Weg.",
     "steps": [
       ["Im Marketplace öffnen", "Jeder Eintrag oben hat einen Knopf, der die Integration im Marketplace (HACS) deines Home Assistant öffnet."],
-      ["Herunterladen und neu starten", "Lade sie dort herunter und starte Home Assistant neu. Eine Integration, die noch nicht in der Standardliste steht, wird vorher als benutzerdefiniertes Repository hinzugefügt; der Knopf erledigt das."],
+      ["Herunterladen", "Lade sie dort herunter. Eine Integration, die noch nicht in der Standardliste steht, wird vorher als benutzerdefiniertes Repository hinzugefügt; der Knopf erledigt das."],
       ["Integration hinzufügen", "Gehe zu {settings} → {devices_services} → {add_integration} und suche nach ihrem Namen. Die README oder die Website beschreibt die Einrichtung."]
     ]
   },

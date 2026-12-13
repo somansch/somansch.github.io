@@ -56,8 +56,8 @@
         "Każda pozycja powyżej ma przycisk, który otwiera integrację w Marketplace (HACS) twojego Home Assistant."
       ],
       [
-        "Pobierz i uruchom ponownie",
-        "Pobierz ją tam i uruchom ponownie Home Assistant. Integracja, której nie ma jeszcze na domyślnej liście, jest najpierw dodawana jako niestandardowe repozytorium; robi to przycisk."
+        "Pobierz",
+        "Pobierz ją tam. Integracja, której nie ma jeszcze na domyślnej liście, jest najpierw dodawana jako niestandardowe repozytorium; robi to przycisk."
       ],
       [
         "Dodaj integrację",

@@ -56,8 +56,8 @@
         "Ogni voce qui sopra ha un pulsante che apre l'integrazione nel Marketplace (HACS) del tuo Home Assistant."
       ],
       [
-        "Scarica e riavvia",
-        "Scaricala lì e riavvia Home Assistant. Un'integrazione che non è ancora nell'elenco predefinito viene prima aggiunta come repository personalizzato; se ne occupa il pulsante."
+        "Scarica",
+        "Scaricala lì. Un'integrazione che non è ancora nell'elenco predefinito viene prima aggiunta come repository personalizzato; se ne occupa il pulsante."
       ],
       [
         "Aggiungi l'integrazione",

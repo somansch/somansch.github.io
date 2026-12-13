@@ -56,8 +56,8 @@
         "Varje post ovan har en knapp som öppnar integrationen i Marketplace (HACS) i din Home Assistant."
       ],
       [
-        "Ladda ner och starta om",
-        "Ladda ner den där och starta om Home Assistant. En integration som ännu inte finns i standardlistan läggs först till som ett anpassat arkiv; det sköter knappen."
+        "Ladda ner",
+        "Ladda ner den där. En integration som ännu inte finns i standardlistan läggs först till som ett anpassat arkiv; det sköter knappen."
       ],
       [
         "Lägg till integrationen",
