@@ -68,6 +68,7 @@
   "foot": {
     "unofficial": "非官方。",
     "disclaimer": "这些集成均与其所使用服务的公司无关，也未获得这些公司的认可或支持。各名称是其所有者的商标。",
-    "coffee": "Buy me a coffee"
+    "thanks": "如果我的某个集成帮到了你，欢迎请我喝杯咖啡或啤酒。",
+    "coffee": "Buy me a ☕/🍺"
   }
 }

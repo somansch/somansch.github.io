@@ -59,6 +59,7 @@
   "foot": {
     "unofficial": "Inoffiziell.",
     "disclaimer": "Keine dieser Integrationen ist mit den Unternehmen verbunden, deren Dienste sie nutzen, oder wird von ihnen unterstützt oder empfohlen. Die Namen sind Marken ihrer Inhaber.",
-    "coffee": "Buy me a coffee"
+    "thanks": "Wenn dir eine meiner Integrationen geholfen hat, freue ich mich über einen Kaffee oder ein Bier.",
+    "coffee": "Buy me a ☕/🍺"
   }
 }

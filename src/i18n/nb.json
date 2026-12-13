@@ -68,6 +68,7 @@
   "foot": {
     "unofficial": "Uoffisiell.",
     "disclaimer": "Ingen av disse integrasjonene er tilknyttet selskapene de bruker tjenestene til, og ingen er godkjent eller støttet av dem. Navnene er varemerker som tilhører sine eiere.",
-    "coffee": "Buy me a coffee"
+    "thanks": "Hvis en av integrasjonene mine har hjulpet deg, blir jeg glad for en kaffe eller en øl.",
+    "coffee": "Buy me a ☕/🍺"
   }
 }
