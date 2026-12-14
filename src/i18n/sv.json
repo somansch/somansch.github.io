@@ -27,13 +27,11 @@
   "list": {
     "eyebrow": "Integrationer",
     "title": "Det som finns.",
-    "card": "Dashboardkort",
-    "listed": "Marketplace standardlista",
-    "custom": "Marketplace: anpassat arkiv",
     "website": "Webbplats",
     "readme": "README",
     "marketplace": "Öppna i Marketplace",
     "github": "GitHub",
+    "enlarge": "Förstora bilden av {name}",
     "retired_title": "Underhålls inte längre",
     "retired": "Underhålls inte längre. Efterföljaren är {name}."
   },

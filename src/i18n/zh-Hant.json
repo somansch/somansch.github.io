@@ -27,13 +27,11 @@
   "list": {
     "eyebrow": "整合",
     "title": "現有的整合。",
-    "card": "儀表板面板",
-    "listed": "Marketplace 預設清單",
-    "custom": "Marketplace：自訂儲存庫",
     "website": "網站",
     "readme": "README",
     "marketplace": "在 Marketplace 中開啟",
     "github": "GitHub",
+    "enlarge": "放大 {name} 的圖片",
     "retired_title": "不再維護",
     "retired": "已不再維護。後繼者是 {name}。"
   },

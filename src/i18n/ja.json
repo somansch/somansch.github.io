@@ -27,13 +27,11 @@
   "list": {
     "eyebrow": "統合",
     "title": "一覧。",
-    "card": "ダッシュボードカード",
-    "listed": "Marketplace のデフォルトリスト",
-    "custom": "Marketplace: カスタムリポジトリ",
     "website": "ウェブサイト",
     "readme": "README",
     "marketplace": "Marketplace で開く",
     "github": "GitHub",
+    "enlarge": "{name} の画像を拡大",
     "retired_title": "メンテナンス終了",
     "retired": "メンテナンスは終了しました。後継は {name} です。"
   },

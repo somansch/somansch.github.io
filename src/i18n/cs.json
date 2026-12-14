@@ -27,13 +27,11 @@
   "list": {
     "eyebrow": "Integrace",
     "title": "Co je k dispozici.",
-    "card": "Karta pro dashboard",
-    "listed": "Výchozí seznam Marketplace",
-    "custom": "Marketplace: vlastní repozitář",
     "website": "Web",
     "readme": "README",
     "marketplace": "Otevřít v Marketplace",
     "github": "GitHub",
+    "enlarge": "Zvětšit obrázek: {name}",
     "retired_title": "Již neudržované",
     "retired": "Již se neudržuje. Jejím nástupcem je {name}."
   },

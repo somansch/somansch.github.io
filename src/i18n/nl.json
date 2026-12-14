@@ -27,13 +27,11 @@
   "list": {
     "eyebrow": "Integraties",
     "title": "Wat er is.",
-    "card": "Dashboardkaart",
-    "listed": "Standaardlijst van de Marketplace",
-    "custom": "Marketplace: aangepaste repository",
     "website": "Website",
     "readme": "README",
     "marketplace": "Openen in de Marketplace",
     "github": "GitHub",
+    "enlarge": "Afbeelding van {name} vergroten",
     "retired_title": "Niet meer onderhouden",
     "retired": "Wordt niet meer onderhouden. De opvolger is {name}."
   },

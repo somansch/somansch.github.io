@@ -27,13 +27,11 @@
   "list": {
     "eyebrow": "Интеграции",
     "title": "Что есть.",
-    "card": "Карточка для панели",
-    "listed": "Список по умолчанию в Marketplace",
-    "custom": "Marketplace: пользовательский репозиторий",
     "website": "Сайт",
     "readme": "README",
     "marketplace": "Открыть в Marketplace",
     "github": "GitHub",
+    "enlarge": "Увеличить изображение: {name}",
     "retired_title": "Больше не поддерживаются",
     "retired": "Больше не поддерживается. Преемник — {name}."
   },

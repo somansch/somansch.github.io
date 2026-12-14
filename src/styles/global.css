@@ -473,8 +473,7 @@ input[type="range"] { width: 100%; accent-color: var(--accent); margin: 0; }
 .catalog-text { display: grid; gap: 8px; }
 .catalog h3 { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px; }
 .catalog-text > p { color: var(--ink-soft); font-size: 0.93rem; }
-.catalog-tags { display: flex; flex-wrap: wrap; gap: 4px 14px; font: 400 0.72rem/1.5 var(--mono); color: var(--ink-faint) !important; }
-.catalog-links { display: flex; flex-wrap: wrap; gap: 4px 18px; font-size: 0.9rem !important; }
+.catalog-links { display: flex; flex-wrap: wrap; gap: 4px 12px; font-size: 0.85rem !important; }
 .catalog-links a { color: var(--ink-soft); }
 .catalog-links a.main { color: var(--accent-text); font-weight: 500; }
 .steps.three { grid-template-columns: repeat(3, minmax(0, 1fr)); margin-bottom: 0; }
@@ -490,3 +489,22 @@ input[type="range"] { width: 100%; accent-color: var(--accent); margin: 0; }
 .catalog.retired .catalog-note a { color: var(--accent-text); }
 .catalog li { scroll-margin-top: 80px; }
 .brand img.avatar { border-radius: 50%; border: 1px solid var(--rule); }
+
+/* An integration's picture: the right third of its entry, and large in a
+   pop-up. */
+.catalog li:has(.shot) { grid-template-columns: 48px minmax(0, 1fr) 33%; column-gap: 14px; }
+.catalog .shot { display: block; border: 1px solid var(--rule); border-radius: var(--radius); background: #111; overflow: hidden; cursor: zoom-in; }
+.catalog .shot img { display: block; width: 100%; height: auto; border-radius: 0; transition: transform 0.3s; }
+.catalog .shot:hover { border-color: var(--ink-faint); }
+.catalog .shot:hover img { transform: scale(1.02); }
+.picture { width: max-content; max-width: calc(100vw - 24px); max-height: calc(100dvh - 24px); margin: auto; padding: 0; border: 1px solid #3a322c; border-radius: var(--radius); background: #111; color: #f3ece6; overflow: hidden; }
+.picture[open] { display: grid; grid-template-rows: auto minmax(0, 1fr); }
+.picture::backdrop { background: rgb(0 0 0 / 0.75); }
+.picture-bar { display: flex; align-items: center; justify-content: space-between; gap: 16px; height: 44px; padding: 0 6px 0 14px; font: 500 0.82rem/1 var(--mono); }
+.picture-bar button { width: 36px; height: 36px; border: 0; background: none; color: inherit; font-size: 1.6rem; line-height: 1; cursor: pointer; }
+.picture img { display: block; width: auto; height: auto; max-width: calc(100vw - 26px); max-height: calc(100dvh - 70px); background-size: contain; background-position: center; background-repeat: no-repeat; }
+html:has(.picture[open]) { overflow: hidden; scrollbar-gutter: stable; }
+@media (max-width: 600px) {
+  .catalog li:has(.shot) { grid-template-columns: 48px minmax(0, 1fr); }
+  .catalog .shot { grid-column: 2; max-width: 200px; }
+}

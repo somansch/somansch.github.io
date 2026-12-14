@@ -27,13 +27,11 @@
   "list": {
     "eyebrow": "Integrasjoner",
     "title": "Det som finnes.",
-    "card": "Dashbordkort",
-    "listed": "Standardlisten i Marketplace",
-    "custom": "Marketplace: egendefinert repo",
     "website": "Nettsted",
     "readme": "README",
     "marketplace": "Åpne i Marketplace",
     "github": "GitHub",
+    "enlarge": "Forstørr bildet av {name}",
     "retired_title": "Vedlikeholdes ikke lenger",
     "retired": "Vedlikeholdes ikke lenger. Etterfølgeren er {name}."
   },

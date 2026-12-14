@@ -27,13 +27,11 @@
   "list": {
     "eyebrow": "Integrazioni",
     "title": "Cosa c'è.",
-    "card": "Scheda per dashboard",
-    "listed": "Elenco predefinito del Marketplace",
-    "custom": "Marketplace: repository personalizzato",
     "website": "Sito web",
     "readme": "README",
     "marketplace": "Apri nel Marketplace",
     "github": "GitHub",
+    "enlarge": "Ingrandisci l'immagine di {name}",
     "retired_title": "Non più mantenute",
     "retired": "Non è più mantenuta. Il suo successore è {name}."
   },

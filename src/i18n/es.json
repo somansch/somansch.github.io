@@ -27,13 +27,11 @@
   "list": {
     "eyebrow": "Integraciones",
     "title": "Lo que hay.",
-    "card": "Tarjeta de panel",
-    "listed": "Lista predeterminada del Marketplace",
-    "custom": "Marketplace: repositorio personalizado",
     "website": "Sitio web",
     "readme": "README",
     "marketplace": "Abrir en el Marketplace",
     "github": "GitHub",
+    "enlarge": "Ampliar la imagen de {name}",
     "retired_title": "Sin mantenimiento",
     "retired": "Ya no se mantiene. Su sucesora es {name}."
   },

@@ -27,13 +27,11 @@
   "list": {
     "eyebrow": "集成",
     "title": "现有的集成。",
-    "card": "仪表盘卡片",
-    "listed": "Marketplace 默认列表",
-    "custom": "Marketplace：自定义存储库",
     "website": "网站",
     "readme": "README",
     "marketplace": "在 Marketplace 中打开",
     "github": "GitHub",
+    "enlarge": "放大 {name} 的图片",
     "retired_title": "不再维护",
     "retired": "已不再维护。后继者是 {name}。"
   },

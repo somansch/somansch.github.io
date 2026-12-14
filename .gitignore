@@ -3,3 +3,6 @@ dist/
 .astro/
 # written by scripts/fetch-versions.mjs
 src/versions.json
+# fetched by scripts/fetch-pictures.mjs
+public/shots/
+src/pictures.json

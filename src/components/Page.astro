@@ -4,6 +4,7 @@ import Base from "../layouts/Base.astro";
 import { INTEGRATIONS, repoUrl, marketplaceUrl } from "../integrations.js";
 import { LOCALES, withHaWords } from "../i18n/index.js";
 import versions from "../versions.json";
+import pictures from "../pictures.json";
 
 const { lang } = Astro.props;
 const t = LOCALES[lang].strings;
@@ -42,16 +43,23 @@ const base = import.meta.env.BASE_URL.endsWith("/") ? import.meta.env.BASE_URL :
                 {versions[item.repo] && <span class="version">{versions[item.repo]}</span>}
               </h3>
               <p>{t.integrations[item.repo]}</p>
-              <p class="catalog-tags">
-                {item.card && <span>{t.list.card}</span>}
-                <span>{item.listed ? t.list.listed : t.list.custom}</span>
-              </p>
               <p class="catalog-links">
                 <a class="main" href={item.site || `${repoUrl(item.repo)}#readme`}>{item.site ? t.list.website : t.list.readme}</a>
                 <a href={marketplaceUrl(item.repo)}>{t.list.marketplace}</a>
                 <a href={repoUrl(item.repo)}>{t.list.github}</a>
               </p>
             </div>
+            {pictures[item.repo] && (
+              <a
+                class="shot"
+                href={`${base}shots/${pictures[item.repo].large}`}
+                data-name={item.name}
+                data-width={pictures[item.repo].width}
+                data-height={pictures[item.repo].height}
+              >
+                <img src={`${base}shots/${item.repo}-small.webp`} alt={t.list.enlarge.replace("{name}", item.name)} width="480" height="360" loading="lazy" />
+              </a>
+            )}
           </li>
         ))}
       </ul>
@@ -91,5 +99,16 @@ const base = import.meta.env.BASE_URL.endsWith("/") ? import.meta.env.BASE_URL :
         ))}
       </ol>
     </section>
+
+    <dialog id="picture" class="picture" aria-labelledby="picture-title">
+      <div class="picture-bar">
+        <span id="picture-title" class="picture-title"></span>
+        <button type="button" aria-label={t.suggest.close}>&times;</button>
+      </div>
+      <img alt="" />
+    </dialog>
   </main>
+  <script>
+    import "../scripts/pictures.js";
+  </script>
 </Base>

@@ -27,13 +27,11 @@
   "list": {
     "eyebrow": "Integracje",
     "title": "Co jest dostępne.",
-    "card": "Karta dashboardu",
-    "listed": "Domyślna lista Marketplace",
-    "custom": "Marketplace: niestandardowe repozytorium",
     "website": "Strona",
     "readme": "README",
     "marketplace": "Otwórz w Marketplace",
     "github": "GitHub",
+    "enlarge": "Powiększ obraz: {name}",
     "retired_title": "Już nierozwijane",
     "retired": "Nie jest już rozwijana. Jej następcą jest {name}."
   },
